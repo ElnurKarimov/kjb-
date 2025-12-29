@@ -1,0 +1,580 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  padding: 20px 0;
+}
+header .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+header .container .top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .container .top .input {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+header .container .top .input i {
+  font-size: 15px;
+  color: rgb(61, 63, 69);
+}
+header .container .top .input input {
+  border: none;
+}
+header .container .top .logo {
+  border: 2px solid black;
+  padding: 5px 10px;
+}
+header .container .top .logo a {
+  font-size: 20px;
+  text-decoration: none;
+  color: rgb(61, 63, 69);
+}
+header .container .top .icons {
+  display: flex;
+  gap: 10px;
+}
+header .container .top .icons i {
+  font-size: 15px;
+  color: rgb(61, 63, 69);
+}
+header .container .top .privateIcon {
+  display: none;
+  font-size: 15px;
+  color: rgb(61, 63, 69);
+}
+header .container .bottom {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .container .bottom nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+header .container .bottom nav ul li a {
+  font-size: 17px;
+  text-decoration: none;
+  color: rgb(61, 63, 69);
+}
+header .container .bottom nav ul li a:hover {
+  color: rgb(121, 113, 234);
+}
+
+#hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url(/assets/image/imgi_9_hero_1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#hero .container {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 0 auto;
+}
+#hero .container .yazi {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#hero .container .yazi h2 {
+  font-family: "Mukta";
+  font-size: 50px;
+  font-weight: 900;
+  line-height: 50px;
+}
+#hero .container .yazi p {
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(61, 63, 69);
+}
+#hero .container .yazi button {
+  width: 25%;
+  padding: 7px;
+  color: white;
+  background-color: rgb(121, 113, 234);
+  border: 1px solid rgb(121, 113, 234);
+}
+
+#heroCard {
+  width: 100%;
+  margin: 32px 0;
+}
+#heroCard .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+#heroCard .container .card {
+  width: 30%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+#heroCard .container .card i {
+  font-size: 50px;
+  margin: 0 auto;
+}
+#heroCard .container .card .yazi {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#heroCard .container .card .yazi h5 {
+  font-family: "Mukta";
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 50px;
+}
+#heroCard .container .card .yazi p {
+  font-size: 17px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(61, 63, 69);
+}
+
+#collection {
+  width: 100%;
+}
+#collection .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+#collection .container .card {
+  width: 30%;
+  position: relative;
+}
+#collection .container .card img {
+  width: 100%;
+  filter: brightness(60%);
+}
+#collection .container .card .yazi {
+  width: 40%;
+  position: absolute;
+  bottom: 3px;
+  left: 5px;
+}
+#collection .container .card .yazi span {
+  font-size: 17px;
+  line-height: 25px;
+  font-weight: 900;
+  font-family: "Mukta";
+  color: white;
+}
+#collection .container .card .yazi h3 {
+  font-family: "Mukta";
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 50px;
+  color: white;
+}
+
+#featured {
+  width: 100%;
+  margin: 32px 0;
+}
+#featured .yaz {
+  width: 30%;
+  margin: 0 auto;
+}
+#featured .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+#featured .container .card {
+  width: 30%;
+  text-align: center;
+}
+#featured .container .card img {
+  width: 100%;
+}
+#featured .container .card span {
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 900;
+  font-family: "Mukta";
+  color: rgb(58, 46, 224);
+}
+#featured .container .card p {
+  font-size: 17px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(61, 63, 69);
+}
+
+#final {
+  width: 100%;
+}
+#final .container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+#final .container .top {
+  width: 20%;
+  margin: 0 auto;
+}
+#final .container .top h3 {
+  font-size: 40px;
+  line-height: 25px;
+  font-weight: 900;
+  font-family: "Mukta";
+}
+#final .container .bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+#final .container .bottom .left {
+  width: 60%;
+  height: auto;
+}
+#final .container .bottom .left img {
+  width: 100%;
+}
+#final .container .bottom .right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+}
+#final .container .bottom .right .mutka {
+  font-size: 30px;
+  line-height: 25px;
+  font-weight: 400;
+  font-family: "Mukta";
+  color: rgb(58, 46, 224);
+}
+#final .container .bottom .right .span {
+  font-size: 16px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(196, 199, 206);
+}
+#final .container .bottom .right p {
+  margin: 0 auto;
+  width: 70%;
+  font-size: 16px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(196, 199, 206);
+}
+#final .container .bottom .right button {
+  width: 30%;
+  padding: 15px 0;
+  margin: 0 auto;
+  background-color: rgb(58, 46, 224);
+  border: 2px solid rgb(58, 46, 224);
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 500;
+  font-family: "Mukta";
+  color: rgb(196, 199, 206);
+  transition: 0.3s;
+  cursor: pointer;
+}
+#final .container .bottom .right button:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  width: 100%;
+  padding: 20px 0;
+}
+footer .container {
+  width: 80%;
+  margin: 0 auto;
+}
+footer .container p {
+  margin: 0 auto;
+  width: 50%;
+  font-size: 16px;
+  line-height: 25px;
+  font-weight: 300;
+  font-family: "Mukta";
+  color: rgb(196, 199, 206);
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+    height: auto;
+  }
+  header .container {
+    width: 90%;
+    height: auto;
+  }
+  header .container .top {
+    width: 100%;
+    height: auto;
+  }
+  header .container .top .input {
+    width: 60%;
+    gap: 2px;
+  }
+  header .container .top .icons {
+    display: none;
+  }
+  header .container .top .privateIcon {
+    display: block;
+  }
+  header .container .bottom {
+    display: none;
+  }
+  #hero {
+    width: 100%;
+  }
+  #hero .container {
+    width: 90%;
+    height: auto;
+  }
+  #hero .container .yazi {
+    width: 100%;
+    height: auto;
+  }
+  #hero .container .yazi h2 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+  #hero .container .yazi p {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  #heroCard {
+    width: 100%;
+    height: auto;
+  }
+  #heroCard .container {
+    width: 90%;
+    height: auto;
+  }
+  #heroCard .container .card {
+    width: 100%;
+    height: auto;
+  }
+  #collection {
+    width: 100%;
+    height: auto;
+  }
+  #collection .container {
+    width: 90%;
+    height: auto;
+  }
+  #collection .container .card {
+    width: 100%;
+    height: auto;
+  }
+  #featured {
+    width: 100%;
+    height: auto;
+  }
+  #featured .container {
+    width: 90%;
+    height: auto;
+  }
+  #featured .container .card {
+    width: 100%;
+  }
+  #final {
+    width: 100%;
+    height: auto;
+  }
+  #final .container {
+    width: 90%;
+  }
+  #final .container .top {
+    width: 30%;
+  }
+  #final .container .bottom {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  #final .container .bottom .left {
+    width: 100%;
+    height: auto;
+  }
+  #final .container .bottom .right {
+    width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+  #final .container .bottom .right .mutka {
+    font-size: 20px;
+  }
+  #final .container .bottom .right .span {
+    font-size: 15px;
+  }
+  #final .container .bottom .right p {
+    width: 100%;
+  }
+  #final .container .bottom .right button {
+    width: 50%;
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  header {
+    width: 100%;
+    height: auto;
+  }
+  header .container {
+    width: 90%;
+    height: auto;
+  }
+  header .container .top {
+    width: 100%;
+    height: auto;
+  }
+  header .container .top .input {
+    width: 60%;
+    gap: 2px;
+  }
+  header .container .top .icons {
+    display: none;
+  }
+  header .container .top .privateIcon {
+    display: block;
+  }
+  header .container .bottom {
+    display: none;
+  }
+  #hero {
+    width: 100%;
+  }
+  #hero .container {
+    width: 50%;
+    height: auto;
+  }
+  #hero .container .yazi {
+    width: 100%;
+    height: auto;
+  }
+  #hero .container .yazi h2 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+  #hero .container .yazi p {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  #heroCard {
+    width: 100%;
+    height: auto;
+  }
+  #heroCard .container {
+    width: 90%;
+    height: auto;
+  }
+  #heroCard .container .card {
+    width: 45%;
+    height: auto;
+  }
+  #collection {
+    width: 100%;
+    height: auto;
+  }
+  #collection .container {
+    width: 90%;
+    height: auto;
+  }
+  #collection .container .card {
+    width: 45%;
+    height: auto;
+  }
+  #featured {
+    width: 100%;
+    height: auto;
+  }
+  #featured .container {
+    width: 90%;
+    height: auto;
+  }
+  #featured .container .card {
+    width: 45%;
+  }
+  #final {
+    width: 100%;
+    height: auto;
+  }
+  #final .container {
+    width: 90%;
+  }
+  #final .container .top {
+    width: 30%;
+  }
+  #final .container .bottom {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  #final .container .bottom .left {
+    width: 100%;
+    height: auto;
+  }
+  #final .container .bottom .right {
+    width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+  #final .container .bottom .right .mutka {
+    font-size: 20px;
+  }
+  #final .container .bottom .right .span {
+    font-size: 15px;
+  }
+  #final .container .bottom .right p {
+    width: 100%;
+  }
+  #final .container .bottom .right button {
+    width: 50%;
+  }
+}

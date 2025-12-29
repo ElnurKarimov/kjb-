@@ -1,0 +1,658 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  padding: 20px 0;
+
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+
+    .top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .input {
+        width: 20%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+        i {
+          font-size: 15px;
+          color: rgb(61, 63, 69);
+        }
+
+        input {
+          border: none;
+        }
+      }
+
+      .logo {
+        border: 2px solid black;
+        padding: 5px 10px;
+
+        a {
+          font-size: 20px;
+          text-decoration: none;
+          color: rgb(61, 63, 69);
+        }
+      }
+
+      .icons {
+        display: flex;
+        gap: 10px;
+
+        i {
+          font-size: 15px;
+          color: rgb(61, 63, 69);
+        }
+      }
+
+      .privateIcon {
+        display: none;
+        font-size: 15px;
+        color: rgb(61, 63, 69);
+      }
+    }
+
+    .bottom {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      nav {
+        ul {
+          list-style: none;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 50px;
+
+          li {
+            a {
+              font-size: 17px;
+              text-decoration: none;
+              color: rgb(61, 63, 69);
+
+              &:hover {
+                color: rgb(121, 113, 234);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+#hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url(/assets/image/imgi_9_hero_1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  .container {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 0 auto;
+
+    .yazi {
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      h2 {
+        font-family: $mukta;
+        font-size: 50px;
+        font-weight: 900;
+        line-height: 50px;
+      }
+
+      p {
+        font-size: 20px;
+        line-height: 25px;
+        font-weight: 300;
+        font-family: $mukta;
+        color: rgb(61, 63, 69);
+      }
+
+      button {
+        width: 25%;
+        padding: 7px;
+        color: white;
+        background-color: rgb(121, 113, 234);
+        border: 1px solid rgb(121, 113, 234);
+      }
+    }
+  }
+}
+
+#heroCard {
+  width: 100%;
+  margin: 32px 0;
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    .card {
+      width: 30%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+
+      i {
+        font-size: 50px;
+        margin: 0 auto;
+      }
+
+      .yazi {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        h5 {
+          font-family: $mukta;
+          font-size: 30px;
+          font-weight: 700;
+          line-height: 50px;
+        }
+
+        p {
+          font-size: 17px;
+          line-height: 25px;
+          font-weight: 300;
+          font-family: $mukta;
+          color: rgb(61, 63, 69);
+        }
+      }
+    }
+  }
+}
+
+#collection {
+  width: 100%;
+
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    .card {
+      width: 30%;
+      position: relative;
+
+      img {
+        width: 100%;
+        filter: brightness(60%);
+      }
+
+      .yazi {
+        width: 40%;
+        position: absolute;
+        bottom: 3px;
+        left: 5px;
+
+        span {
+          font-size: 17px;
+          line-height: 25px;
+          font-weight: 900;
+          font-family: $mukta;
+          color: white;
+        }
+
+        h3 {
+          font-family: $mukta;
+          font-size: 30px;
+          font-weight: 700;
+          line-height: 50px;
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+#featured {
+  width: 100%;
+  margin: 32px 0;
+
+  .yaz {
+    width: 30%;
+    margin: 0 auto;
+  }
+
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+
+    .card {
+      width: 30%;
+      text-align: center;
+
+      img {
+        width: 100%;
+      }
+
+      span {
+        font-size: 20px;
+        line-height: 25px;
+        font-weight: 900;
+        font-family: $mukta;
+        color: rgb(58, 46, 224);
+      }
+
+      p {
+        font-size: 17px;
+        line-height: 25px;
+        font-weight: 300;
+        font-family: $mukta;
+        color: rgb(61, 63, 69);
+      }
+    }
+  }
+}
+#final {
+  width: 100%;
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    .top {
+      width: 20%;
+      margin: 0 auto;
+      h3 {
+        font-size: 40px;
+        line-height: 25px;
+        font-weight: 900;
+        font-family: $mukta;
+      }
+    }
+    .bottom {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      .left {
+        width: 60%;
+        height: auto;
+        img {
+          width: 100%;
+        }
+      }
+      .right {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        .mutka {
+          font-size: 30px;
+          line-height: 25px;
+          font-weight: 400;
+          font-family: $mukta;
+          color: rgb(58, 46, 224);
+        }
+        .span {
+          font-size: 16px;
+          line-height: 25px;
+          font-weight: 300;
+          font-family: $mukta;
+          color: rgb(196, 199, 206);
+        }
+        p {
+          margin: 0 auto;
+          width: 70%;
+          font-size: 16px;
+          line-height: 25px;
+          font-weight: 300;
+          font-family: $mukta;
+          color: rgb(196, 199, 206);
+        }
+        button {
+          width: 30%;
+          padding: 15px 0;
+          margin: 0 auto;
+          background-color: rgb(58, 46, 224);
+          border: 2px solid rgb(58, 46, 224);
+          font-size: 20px;
+          line-height: 25px;
+          font-weight: 500;
+          font-family: $mukta;
+          color: rgb(196, 199, 206);
+          transition: 0.3s;
+          cursor: pointer;
+          &:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+          }
+        }
+      }
+    }
+  }
+}
+footer {
+  width: 100%;
+  padding: 20px 0;
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    p {
+      margin: 0 auto;
+      width: 50%;
+      font-size: 16px;
+      line-height: 25px;
+      font-weight: 300;
+      font-family: $mukta;
+      color: rgb(196, 199, 206);
+    }
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .top {
+        width: 100%;
+        height: auto;
+
+        .input {
+          width: 60%;
+          gap: 2px;
+        }
+
+        .icons {
+          display: none;
+        }
+
+        .privateIcon {
+          display: block;
+        }
+      }
+
+      .bottom {
+        display: none;
+      }
+    }
+  }
+
+  #hero {
+    width: 100%;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .yazi {
+        width: 100%;
+        height: auto;
+
+        h2 {
+          font-size: 30px;
+          line-height: 30px;
+        }
+
+        p {
+          font-size: 15px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+
+  #heroCard {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  #collection {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  #featured {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 100%;
+      }
+    }
+  }
+  #final {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 90%;
+      .top {
+        width: 30%;
+      }
+      .bottom {
+        width: 100%;
+        flex-wrap: wrap;
+        .left {
+          width: 100%;
+          height: auto;
+        }
+        .right {
+          width: 100%;
+          height: auto;
+          gap: 20px;
+          .mutka {
+            font-size: 20px;
+          }
+          .span {
+            font-size: 15px;
+          }
+          p {
+            width: 100%;
+          }
+          button {
+            width: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  header {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .top {
+        width: 100%;
+        height: auto;
+
+        .input {
+          width: 60%;
+          gap: 2px;
+        }
+
+        .icons {
+          display: none;
+        }
+
+        .privateIcon {
+          display: block;
+        }
+      }
+
+      .bottom {
+        display: none;
+      }
+    }
+  }
+
+  #hero {
+    width: 100%;
+
+    .container {
+      width: 50%;
+      height: auto;
+
+      .yazi {
+        width: 100%;
+        height: auto;
+
+        h2 {
+          font-size: 30px;
+          line-height: 30px;
+        }
+
+        p {
+          font-size: 15px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+
+  #heroCard {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 45%;
+        height: auto;
+      }
+    }
+  }
+
+  #collection {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 45%;
+        height: auto;
+      }
+    }
+  }
+
+  #featured {
+    width: 100%;
+    height: auto;
+
+    .container {
+      width: 90%;
+      height: auto;
+
+      .card {
+        width: 45%;
+      }
+    }
+  }
+  #final {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 90%;
+      .top {
+        width: 30%;
+      }
+      .bottom {
+        width: 100%;
+        flex-wrap: wrap;
+        .left {
+          width: 100%;
+          height: auto;
+        }
+        .right {
+          width: 100%;
+          height: auto;
+          gap: 20px;
+          .mutka {
+            font-size: 20px;
+          }
+          .span {
+            font-size: 15px;
+          }
+          p {
+            width: 100%;
+          }
+          button {
+            width: 50%;
+          }
+        }
+      }
+    }
+  }
+}

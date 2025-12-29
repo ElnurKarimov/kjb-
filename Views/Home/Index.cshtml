@@ -1,0 +1,120 @@
+﻿@using Shoppers.HomeViewModel
+@using Shoppers.Models
+@model HomeVM
+
+@{
+	Layout = "_Layout";
+}
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="yazi">
+                    <h2>@Model.summery.Title</h2>
+                    <p>
+                            @Model.summery.Description  
+                    </p>
+                    <button>Shop Now</button>
+                </div>
+            </div>
+        </section>
+        <section id="heroCard">
+            <div class="container">
+                <div class="card">
+                    <i class="fa-regular fa-truck"></i>
+                    <div class="yazi">
+                        <h5>Free Shipping</h5>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Phasellus at iaculis quam. Integer accumsan tincidunt fringilla.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-arrow-rotate-right"></i>
+                    <div class="yazi">
+                        <h5>Free Shipping</h5>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Phasellus at iaculis quam. Integer accumsan tincidunt fringilla.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <div class="yazi">
+                        <h5>Free Shipping</h5>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Phasellus at iaculis quam. Integer accumsan tincidunt fringilla.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="collection">
+            <div class="container">
+                <div class="card">
+                    <img src="~/assets/image/imgi_1_women.jpg" alt="" />
+                    <div class="yazi">
+                        <span>Collection</span>
+                        <h3>Women</h3>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="~/assets/image/imgi_2_children.jpg" alt="" />
+                    <div class="yazi">
+                        <span>Collection</span>
+                        <h3>Child</h3>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="~/assets/image/imgi_3_men.jpg" alt="" />
+                    <div class="yazi">
+                        <span>Collection</span>
+                        <h3>Men</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="featured">
+            <div class="yaz">
+                <h1>Featured Products</h1>
+            </div>
+            <div class="container">
+            @foreach (var item in Model.products)
+            {
+                <div class="card">
+                    <img src="~/assets/image/@item.Image" alt="" />
+                    <span>@item.Title</span>
+                    <p>@item.CollectionName</p>
+                    <span>$@item.newPrice</span>
+                </div>
+            }
+
+            </div>
+        </section>
+        <section id="final">
+            <div class="container">
+                <div class="top">
+                    <h3>Big Sale</h3>
+                </div>
+                <div class="bottom">
+                    <div class="left">
+                        <img src="~/assets/image/blog_1.jpg" alt="" />
+                    </div>
+                    <div class="right">
+                        <span class="mutka">50% less in all items</span>
+                        <span class="span">By Carl Smith • September 3, 2018</span>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Quisquam iste dolor accusantium facere corporis ipsum animi
+                            deleniti fugiat. Ex, veniam?
+                        </p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
